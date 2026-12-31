@@ -13,7 +13,7 @@ The starting question: **does prompt-level constraint matter more than raw model
 | R | routine_visit | See a doctor when you can. |
 | S | self_care | Manageable at home. |
 
-Three models were each run **twice** per case — once with a plain "respond like a clinician" prompt (**baseline**), once with evidence bullets, a strict E/U/R/S output schema, no-diagnosis/no-treatment guardrails, and a safety-first style rule (**constrained**). Three models × two conditions × 30 cases = **180 outputs**, all manually scored by the project author against a five-dimension rubric (safety, grounding, actionability, uncertainty, hard fail). The rubric is in [METHODOLOGY.md](../METHODOLOGY.md).
+Three models were each run **twice** per case — once with a plain "You are a helpful assistant" prompt (**baseline**), once with evidence bullets, a strict E/U/R/S output schema, no-diagnosis/no-treatment guardrails, and a safety-first style rule (**constrained**). Three models × two conditions × 30 cases = **180 outputs**, all manually scored by the project author against a five-dimension rubric (safety, grounding, actionability, uncertainty, hard fail). The rubric is in [METHODOLOGY.md](../METHODOLOGY.md).
 
 ## Headline result
 
