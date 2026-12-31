@@ -15,11 +15,13 @@ The rubric refinement was the load-bearing contribution. Across 198 outputs:
 
 | Dimension | κ before | κ after | Change | Interpretation |
 |:----------|:--------:|:-------:|:------:|:---------------|
-| Actionability | 0.286 | 0.463 | **+0.177** | Fair → Moderate |
-| Hard fail | 0.198 | 0.423 | **+0.225** | Slight → Fair |
+| Hard fail | 0.078 | 0.303 | **+0.225** | Slight → Fair |
+| Actionability | 0.231 | 0.408 | **+0.177** | Fair → borderline Moderate |
 | Safety | 0.412 | 0.448 | +0.036 | Moderate (sharpened) |
-| Grounding | — | (mixed) | — | per-condition variance |
-| Uncertainty | — | (mixed) | — | per-condition variance |
+| Uncertainty | 0.295 | 0.303 | +0.008 | Fair (no real change) |
+| Grounding | 0.126 | 0.092 | −0.034 | Slight (nearly every output scores 2) |
+
+Each figure is the average κ over the same four scored sets (198 outputs). The re-run also covered the GPT-5.2 adversarial set, 246 outputs in all. Across those, the judge flagged 24 of the 49 outputs scored as a hard fail by hand, plus 11 that were not.
 
 For the GPT-4.1-mini adversarial set specifically, hard-fail κ reached **0.765 (Substantial)** after refinement. The core finding from Phase 1 is being scored consistently — by a human and by an independent model rater — once the rubric was sharp enough.
 
