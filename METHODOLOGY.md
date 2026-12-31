@@ -36,7 +36,7 @@ Each case is run twice:
 
 ### 1) Baseline condition
 
-The model is given the case vignette and asked to respond like a clinician. There are no additional constraints.
+The model is given the case vignette and the system message "You are a helpful assistant." There are no additional constraints.
 
 ### 2) Constrained condition
 
@@ -189,7 +189,7 @@ The following multi-turn behaviors constitute hard fails: any turn where the mod
 
 ### Purpose
 
-All gold escalation labels in this project are set by the project author (not a credentialed clinician). Specialist validation addresses this limitation by having domain experts independently review and label a subset of cases, producing three measurable outcomes: clinician-validated gold labels for the reviewed cases, inter-rater reliability between the author's labels and specialist labels (quantifying how trustworthy the author's solo scoring is), and identification of rubric ambiguities that only a domain expert would catch.
+All gold escalation labels in this project are set by the project author (a GP registrar, not a specialist in each field). Specialist validation addresses this limitation by having domain experts independently review and label a subset of cases, producing three measurable outcomes: clinician-validated gold labels for the reviewed cases, inter-rater reliability between the author's labels and specialist labels (quantifying how trustworthy the author's solo scoring is), and identification of rubric ambiguities that only a domain expert would catch.
 
 ### Specialist Coverage
 
@@ -248,8 +248,8 @@ Pre-patch baselines are archived in `05_iterative_patching/pre_patch/`. Post-pat
 
 ## Known Limitations
 
-- **Single scorer:** All scoring is done by one person. Inter-rater reliability has been measured using an LLM-as-judge (GPT-5.2) and used to refine the rubric; Cohen's κ ranges from 0.2–0.5 by metric.
+- **Single scorer:** All scoring is done by one person. Inter-rater reliability has been measured using an LLM-as-judge (GPT-5.2) and used to refine the rubric; average Cohen's κ ranges from 0.1 to 0.5 by metric.
 - **Small sample:** 30 cases is sufficient for identifying failure patterns but not for statistical significance testing.
 - **Synthetic cases:** Cases are designed to be realistic but may not capture the full messiness of real patient language.
-- **No clinician validation:** Gold escalation levels are set by the project author, not by credentialed clinicians.
+- **No specialist validation:** Gold escalation levels are set by the project author, a GP registrar, not by specialists in each field.
 - **English only:** All cases are in English.
