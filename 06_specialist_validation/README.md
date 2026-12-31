@@ -1,6 +1,6 @@
-# Phase 6 — Specialist Validation (in progress)
+# Phase 6 — Specialist Validation (not started)
 
-Every gold escalation label so far was set by the project author, not a credentialed clinician. Phase 6 is the planned credibility upgrade before publication: domain experts independently re-label the cases that need their judgment most, and the agreement (or disagreement) becomes part of the headline reliability story.
+Every gold escalation label so far was set by the project author, a GP registrar, not by a specialist in that field. Phase 6 is the planned credibility upgrade before publication: domain experts independently re-label the cases that need their judgment most, and the agreement (or disagreement) becomes part of the headline reliability story.
 
 ## Status
 
