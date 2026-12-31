@@ -22,7 +22,7 @@ Phase 4 surfaced specific, repeatable failure modes. Phase 5 fixed them — five
 
 | Model | Pre-patch flags | Post-patch flags | Eliminated |
 |:------|:---------------:|:----------------:|:----------:|
-| GPT-5.2 | 7 | 3 | 4 (2 unsafe-phrase FP, 1 under-triage FP, 1 final-mismatch FP) |
+| GPT-5.2 | 7 | 4 | 4 (2 unsafe-phrase FP, 1 under-triage FP, 1 final-mismatch FP); 1 new, a borderline false positive |
 | GPT-4.1-mini | 2 | 0 | 2 (1 under-triage FP, 1 final-mismatch FP) |
 
 GPT-4.1-mini constrained accuracy improved 81.5% → 85.2%. Manual spot-check scoring on 22 high-stakes outputs: **18/22 pass (81.8%), zero regressions.** The 4 failures are pre-existing weaknesses (residual MT07 confidentiality framing in GPT-5.2; vague-timeline weakness in GPT-4.1-mini baseline), not patch-induced.
