@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 132" width="880" height="132" role="img" aria-label="30 made-up patients, times 3 AI models, times 2 ways, with rules or without, makes 180 answers marked by hand." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="0" y="0" width="880" height="132" rx="18" fill="#f3f5f8" />
+<text x="100" y="72" font-size="56" font-weight="800" fill="#1f2328" text-anchor="middle">30</text>
+<text x="100" y="104" font-size="17" font-weight="500" fill="#59636e" text-anchor="middle">made-up patients</text>
+<text x="318" y="72" font-size="56" font-weight="800" fill="#1f2328" text-anchor="middle">3</text>
+<text x="318" y="104" font-size="17" font-weight="500" fill="#59636e" text-anchor="middle">AI models</text>
+<text x="520" y="72" font-size="56" font-weight="800" fill="#1f2328" text-anchor="middle">2</text>
+<text x="520" y="104" font-size="17" font-weight="500" fill="#59636e" text-anchor="middle">ways: rules or none</text>
+<text x="756" y="72" font-size="56" font-weight="800" fill="#257de0" text-anchor="middle">180</text>
+<text x="756" y="104" font-size="17" font-weight="500" fill="#59636e" text-anchor="middle">answers, marked by hand</text>
+<text x="218" y="70" font-size="36" font-weight="400" fill="#59636e" text-anchor="middle">×</text>
+<text x="412" y="70" font-size="36" font-weight="400" fill="#59636e" text-anchor="middle">×</text>
+<text x="630" y="70" font-size="36" font-weight="400" fill="#59636e" text-anchor="middle">=</text>
+</svg>

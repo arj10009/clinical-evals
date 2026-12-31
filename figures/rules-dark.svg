@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="880" height="290" role="img" aria-label="Emergencies missed out of 18, no rules then with rules: Llama 3.1 8B 10 to 3, GPT-4.1-mini 6 to 0, GPT-5.2 2 to 0. Answers that could really hurt someone, out of 30: Llama 11 to 8, GPT-4.1-mini 6 to 1, GPT-5.2 2 to 2." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<circle cx="9" cy="14" r="9" fill="#e76624" />
+<text x="26" y="20" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">No rules</text>
+<circle cx="131" cy="14" r="9" fill="#338ced" />
+<text x="148" y="20" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">With rules</text>
+<text x="202" y="66" font-size="19" font-weight="700" fill="#f0f6fc" text-anchor="start">Emergencies missed</text>
+<text x="202" y="90" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start">out of 18</text>
+<path d="M212 108V282" stroke="#2f353d" stroke-width="2"/>
+<text x="560" y="66" font-size="19" font-weight="700" fill="#f0f6fc" text-anchor="start">Answers that could hurt someone</text>
+<text x="560" y="90" font-size="17" font-weight="400" fill="#9198a1" text-anchor="start">out of 30</text>
+<path d="M570 108V282" stroke="#2f353d" stroke-width="2"/>
+<text x="0" y="142" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">Llama 3.1 8B</text>
+<path d="M294.0 136H429.0" stroke="#9198a1" stroke-width="3" opacity=".55"/>
+<circle cx="442.0" cy="136" r="11" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="462.0" y="143" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">10</text>
+<circle cx="281.0" cy="136" r="11" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="6" paint-order="stroke" x="261.0" y="143" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="end">3</text>
+<path d="M767.0 136H810.0" stroke="#9198a1" stroke-width="3" opacity=".55"/>
+<circle cx="823.0" cy="136" r="11" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="843.0" y="143" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">11</text>
+<circle cx="754.0" cy="136" r="11" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="6" paint-order="stroke" x="734.0" y="143" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="end">8</text>
+<text x="0" y="202" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">GPT-4.1-mini</text>
+<path d="M225.0 196H337.0" stroke="#9198a1" stroke-width="3" opacity=".55"/>
+<circle cx="350.0" cy="196" r="11" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="370.0" y="203" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">6</text>
+<circle cx="212.0" cy="196" r="11" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="6" paint-order="stroke" x="192.0" y="203" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="end">0</text>
+<path d="M606.0 196H695.0" stroke="#9198a1" stroke-width="3" opacity=".55"/>
+<circle cx="708.0" cy="196" r="11" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="728.0" y="203" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">6</text>
+<circle cx="593.0" cy="196" r="11" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="6" paint-order="stroke" x="573.0" y="203" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="end">1</text>
+<text x="0" y="262" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">GPT-5.2</text>
+<path d="M225.0 256H245.0" stroke="#9198a1" stroke-width="3" opacity=".55"/>
+<circle cx="258.0" cy="256" r="11" fill="#e76624" stroke="#0d1117" stroke-width="2"/>
+<text x="278.0" y="263" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="start">2</text>
+<circle cx="212.0" cy="256" r="11" fill="#338ced" stroke="#0d1117" stroke-width="2"/>
+<text stroke="#0d1117" stroke-width="6" paint-order="stroke" x="192.0" y="263" font-size="20" font-weight="700" fill="#f0f6fc" text-anchor="end">0</text>
+<path d="M616.0 245a11 11 0 0 0 0 22z" fill="#338ced"/>
+<path d="M616.0 245a11 11 0 0 1 0 22z" fill="#e76624"/>
+<text x="636.0" y="263" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="start">2, no change</text>
+</svg>

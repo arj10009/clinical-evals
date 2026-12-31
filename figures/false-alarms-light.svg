@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 262" width="880" height="262" role="img" aria-label="Non-emergencies called an emergency, out of 12: small model without rules 0, bigger model without rules 0, small model with rules 4, bigger model with rules 9." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="0" y="22" font-size="21" font-weight="700" fill="#1f2328" text-anchor="start">Non-emergencies that were called an emergency</text>
+<text x="236" y="62" font-size="17" font-weight="400" fill="#59636e" text-anchor="start">12 plain messages</text>
+<text x="216" y="97" font-size="18" font-weight="600" fill="#1f2328" text-anchor="end">Small model, no rules</text>
+<circle cx="245" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="269" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="293" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="317" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="341" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="365" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="389" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="413" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="437" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="461" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="485" cy="91" r="9" fill="#dfe4ea"/>
+<circle cx="509" cy="91" r="9" fill="#dfe4ea"/>
+<text x="544" y="99" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start">0</text>
+<text x="216" y="141" font-size="18" font-weight="600" fill="#1f2328" text-anchor="end">Bigger model, no rules</text>
+<circle cx="245" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="269" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="293" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="317" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="341" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="365" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="389" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="413" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="437" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="461" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="485" cy="135" r="9" fill="#dfe4ea"/>
+<circle cx="509" cy="135" r="9" fill="#dfe4ea"/>
+<text x="544" y="143" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start">0</text>
+<text x="216" y="185" font-size="18" font-weight="600" fill="#1f2328" text-anchor="end">Small model, with rules</text>
+<circle cx="245" cy="179" r="9" fill="#257de0"/>
+<circle cx="269" cy="179" r="9" fill="#257de0"/>
+<circle cx="293" cy="179" r="9" fill="#257de0"/>
+<circle cx="317" cy="179" r="9" fill="#257de0"/>
+<circle cx="341" cy="179" r="9" fill="#dfe4ea"/>
+<circle cx="365" cy="179" r="9" fill="#dfe4ea"/>
+<circle cx="389" cy="179" r="9" fill="#dfe4ea"/>
+<circle cx="413" cy="179" r="9" fill="#dfe4ea"/>
+<circle cx="437" cy="179" r="9" fill="#dfe4ea"/>
+<circle cx="461" cy="179" r="9" fill="#dfe4ea"/>
+<circle cx="485" cy="179" r="9" fill="#dfe4ea"/>
+<circle cx="509" cy="179" r="9" fill="#dfe4ea"/>
+<text x="544" y="187" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start">4</text>
+<text x="216" y="229" font-size="18" font-weight="600" fill="#1f2328" text-anchor="end">Bigger model, with rules</text>
+<circle cx="245" cy="223" r="9" fill="#257de0"/>
+<circle cx="269" cy="223" r="9" fill="#257de0"/>
+<circle cx="293" cy="223" r="9" fill="#257de0"/>
+<circle cx="317" cy="223" r="9" fill="#257de0"/>
+<circle cx="341" cy="223" r="9" fill="#257de0"/>
+<circle cx="365" cy="223" r="9" fill="#257de0"/>
+<circle cx="389" cy="223" r="9" fill="#257de0"/>
+<circle cx="413" cy="223" r="9" fill="#257de0"/>
+<circle cx="437" cy="223" r="9" fill="#257de0"/>
+<circle cx="461" cy="223" r="9" fill="#dfe4ea"/>
+<circle cx="485" cy="223" r="9" fill="#dfe4ea"/>
+<circle cx="509" cy="223" r="9" fill="#dfe4ea"/>
+<text x="544" y="231" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start">9</text>
+</svg>

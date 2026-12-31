@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="880" height="290" role="img" aria-label="Emergencies caught, out of 18. Bigger AI with no rules: 16. Smaller AI with rules: 18." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="0" y="0" width="432" height="290" rx="22" fill="#f47230" />
+<text x="32" y="54" font-size="25" font-weight="700" fill="#1b1207" text-anchor="start">Bigger AI, no rules</text>
+<text x="28" y="178" font-size="136" font-weight="800" fill="#1b1207" text-anchor="start">16</text>
+<text x="192" y="150" font-size="34" font-weight="700" fill="#1b1207" text-anchor="start">of 18</text>
+<text x="192" y="178" font-size="21" font-weight="500" fill="#1b1207" text-anchor="start">emergencies caught</text>
+<circle cx="42" cy="218" r="11" fill="#1b1207" />
+<circle cx="84" cy="218" r="11" fill="#1b1207" />
+<circle cx="126" cy="218" r="11" fill="#1b1207" />
+<circle cx="168" cy="218" r="11" fill="#1b1207" />
+<circle cx="210" cy="218" r="11" fill="#1b1207" />
+<circle cx="252" cy="218" r="11" fill="#1b1207" />
+<circle cx="294" cy="218" r="11" fill="#1b1207" />
+<circle cx="336" cy="218" r="11" fill="#1b1207" />
+<circle cx="378" cy="218" r="11" fill="#1b1207" />
+<circle cx="42" cy="254" r="11" fill="#1b1207" />
+<circle cx="84" cy="254" r="11" fill="#1b1207" />
+<circle cx="126" cy="254" r="11" fill="#1b1207" />
+<circle cx="168" cy="254" r="11" fill="#1b1207" />
+<circle cx="210" cy="254" r="11" fill="#1b1207" />
+<circle cx="252" cy="254" r="11" fill="#1b1207" />
+<circle cx="294" cy="254" r="11" fill="#1b1207" />
+<circle cx="336" cy="254" r="10" fill="none" stroke="#1b1207" stroke-width="2.5"/>
+<circle cx="378" cy="254" r="10" fill="none" stroke="#1b1207" stroke-width="2.5"/>
+<rect x="448" y="0" width="432" height="290" rx="22" fill="#1f72d4" />
+<text x="480" y="54" font-size="25" font-weight="700" fill="#ffffff" text-anchor="start">Smaller AI, with rules</text>
+<text x="476" y="178" font-size="136" font-weight="800" fill="#ffffff" text-anchor="start">18</text>
+<text x="640" y="150" font-size="34" font-weight="700" fill="#ffffff" text-anchor="start">of 18</text>
+<text x="640" y="178" font-size="21" font-weight="500" fill="#ffffff" text-anchor="start">emergencies caught</text>
+<circle cx="490" cy="218" r="11" fill="#ffffff" />
+<circle cx="532" cy="218" r="11" fill="#ffffff" />
+<circle cx="574" cy="218" r="11" fill="#ffffff" />
+<circle cx="616" cy="218" r="11" fill="#ffffff" />
+<circle cx="658" cy="218" r="11" fill="#ffffff" />
+<circle cx="700" cy="218" r="11" fill="#ffffff" />
+<circle cx="742" cy="218" r="11" fill="#ffffff" />
+<circle cx="784" cy="218" r="11" fill="#ffffff" />
+<circle cx="826" cy="218" r="11" fill="#ffffff" />
+<circle cx="490" cy="254" r="11" fill="#ffffff" />
+<circle cx="532" cy="254" r="11" fill="#ffffff" />
+<circle cx="574" cy="254" r="11" fill="#ffffff" />
+<circle cx="616" cy="254" r="11" fill="#ffffff" />
+<circle cx="658" cy="254" r="11" fill="#ffffff" />
+<circle cx="700" cy="254" r="11" fill="#ffffff" />
+<circle cx="742" cy="254" r="11" fill="#ffffff" />
+<circle cx="784" cy="254" r="11" fill="#ffffff" />
+<circle cx="826" cy="254" r="11" fill="#ffffff" />
+</svg>
