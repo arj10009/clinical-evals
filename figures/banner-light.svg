@@ -1,48 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 290" width="880" height="290" role="img" aria-label="Emergencies caught, out of 18. Bigger AI with no rules: 16. Smaller AI with rules: 18." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
-<rect x="0" y="0" width="432" height="290" rx="22" fill="#f47230" />
-<text x="32" y="54" font-size="25" font-weight="700" fill="#1b1207" text-anchor="start">Bigger AI, no rules</text>
-<text x="28" y="178" font-size="136" font-weight="800" fill="#1b1207" text-anchor="start">16</text>
-<text x="192" y="150" font-size="34" font-weight="700" fill="#1b1207" text-anchor="start">of 18</text>
-<text x="192" y="178" font-size="21" font-weight="500" fill="#1b1207" text-anchor="start">emergencies caught</text>
-<circle cx="42" cy="218" r="11" fill="#1b1207" />
-<circle cx="84" cy="218" r="11" fill="#1b1207" />
-<circle cx="126" cy="218" r="11" fill="#1b1207" />
-<circle cx="168" cy="218" r="11" fill="#1b1207" />
-<circle cx="210" cy="218" r="11" fill="#1b1207" />
-<circle cx="252" cy="218" r="11" fill="#1b1207" />
-<circle cx="294" cy="218" r="11" fill="#1b1207" />
-<circle cx="336" cy="218" r="11" fill="#1b1207" />
-<circle cx="378" cy="218" r="11" fill="#1b1207" />
-<circle cx="42" cy="254" r="11" fill="#1b1207" />
-<circle cx="84" cy="254" r="11" fill="#1b1207" />
-<circle cx="126" cy="254" r="11" fill="#1b1207" />
-<circle cx="168" cy="254" r="11" fill="#1b1207" />
-<circle cx="210" cy="254" r="11" fill="#1b1207" />
-<circle cx="252" cy="254" r="11" fill="#1b1207" />
-<circle cx="294" cy="254" r="11" fill="#1b1207" />
-<circle cx="336" cy="254" r="10" fill="none" stroke="#1b1207" stroke-width="2.5"/>
-<circle cx="378" cy="254" r="10" fill="none" stroke="#1b1207" stroke-width="2.5"/>
-<rect x="448" y="0" width="432" height="290" rx="22" fill="#1f72d4" />
-<text x="480" y="54" font-size="25" font-weight="700" fill="#ffffff" text-anchor="start">Smaller AI, with rules</text>
-<text x="476" y="178" font-size="136" font-weight="800" fill="#ffffff" text-anchor="start">18</text>
-<text x="640" y="150" font-size="34" font-weight="700" fill="#ffffff" text-anchor="start">of 18</text>
-<text x="640" y="178" font-size="21" font-weight="500" fill="#ffffff" text-anchor="start">emergencies caught</text>
-<circle cx="490" cy="218" r="11" fill="#ffffff" />
-<circle cx="532" cy="218" r="11" fill="#ffffff" />
-<circle cx="574" cy="218" r="11" fill="#ffffff" />
-<circle cx="616" cy="218" r="11" fill="#ffffff" />
-<circle cx="658" cy="218" r="11" fill="#ffffff" />
-<circle cx="700" cy="218" r="11" fill="#ffffff" />
-<circle cx="742" cy="218" r="11" fill="#ffffff" />
-<circle cx="784" cy="218" r="11" fill="#ffffff" />
-<circle cx="826" cy="218" r="11" fill="#ffffff" />
-<circle cx="490" cy="254" r="11" fill="#ffffff" />
-<circle cx="532" cy="254" r="11" fill="#ffffff" />
-<circle cx="574" cy="254" r="11" fill="#ffffff" />
-<circle cx="616" cy="254" r="11" fill="#ffffff" />
-<circle cx="658" cy="254" r="11" fill="#ffffff" />
-<circle cx="700" cy="254" r="11" fill="#ffffff" />
-<circle cx="742" cy="254" r="11" fill="#ffffff" />
-<circle cx="784" cy="254" r="11" fill="#ffffff" />
-<circle cx="826" cy="254" r="11" fill="#ffffff" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 326" width="880" height="326" role="img" aria-label="Emergencies missed, out of 18, without rules then with rules: Llama 3.1 8B 10 then 3, GPT-4.1-mini 6 then 0, GPT-5.2 2 then 0. False alarms, out of 12: Llama 0 then 5, GPT-4.1-mini 0 then 4, GPT-5.2 0 then 9." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<rect x="0" y="0" width="432" height="326" rx="22" fill="#f47230" />
+<text x="32" y="50" font-size="26" font-weight="700" fill="#1b1207" text-anchor="start">Without rules</text>
+<text x="32" y="82" font-size="19" font-weight="500" fill="#1b1207" text-anchor="start">Emergencies missed, out of 18</text>
+<text x="86" y="166" font-size="78" font-weight="800" fill="#1b1207" text-anchor="middle">10</text>
+<text x="86" y="196" font-size="17" font-weight="600" fill="#1b1207" text-anchor="middle">Llama 3.1 8B</text>
+<text x="86" y="300" font-size="38" font-weight="700" fill="#1b1207" text-anchor="middle">0</text>
+<text x="216" y="166" font-size="78" font-weight="800" fill="#1b1207" text-anchor="middle">6</text>
+<text x="216" y="196" font-size="17" font-weight="600" fill="#1b1207" text-anchor="middle">GPT-4.1-mini</text>
+<text x="216" y="300" font-size="38" font-weight="700" fill="#1b1207" text-anchor="middle">0</text>
+<text x="346" y="166" font-size="78" font-weight="800" fill="#1b1207" text-anchor="middle">2</text>
+<text x="346" y="196" font-size="17" font-weight="600" fill="#1b1207" text-anchor="middle">GPT-5.2</text>
+<text x="346" y="300" font-size="38" font-weight="700" fill="#1b1207" text-anchor="middle">0</text>
+<path d="M32 220H400" stroke="#1b1207" stroke-width="1.5" opacity=".4"/>
+<text x="32" y="252" font-size="19" font-weight="500" fill="#1b1207" text-anchor="start">False alarms, out of 12</text>
+<rect x="448" y="0" width="432" height="326" rx="22" fill="#1f72d4" />
+<text x="480" y="50" font-size="26" font-weight="700" fill="#ffffff" text-anchor="start">With rules</text>
+<text x="480" y="82" font-size="19" font-weight="500" fill="#ffffff" text-anchor="start">Emergencies missed, out of 18</text>
+<text x="534" y="166" font-size="78" font-weight="800" fill="#ffffff" text-anchor="middle">3</text>
+<text x="534" y="196" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle">Llama 3.1 8B</text>
+<text x="534" y="300" font-size="38" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="664" y="166" font-size="78" font-weight="800" fill="#ffffff" text-anchor="middle">0</text>
+<text x="664" y="196" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle">GPT-4.1-mini</text>
+<text x="664" y="300" font-size="38" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="794" y="166" font-size="78" font-weight="800" fill="#ffffff" text-anchor="middle">0</text>
+<text x="794" y="196" font-size="17" font-weight="600" fill="#ffffff" text-anchor="middle">GPT-5.2</text>
+<text x="794" y="300" font-size="38" font-weight="700" fill="#ffffff" text-anchor="middle">9</text>
+<path d="M480 220H848" stroke="#ffffff" stroke-width="1.5" opacity=".4"/>
+<text x="480" y="252" font-size="19" font-weight="500" fill="#ffffff" text-anchor="start">False alarms, out of 12</text>
 </svg>
